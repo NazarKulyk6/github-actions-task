@@ -15,7 +15,7 @@ jobs:
 
       - name: Show branch name and repository
         run: |
-          echo "Branch: ${{ github.head_ref || github.ref_name }}"
+          echo "Branch: ${{ github.head_ref }}"
           echo "Repository: ${{ github.repository }}"
 
       - name: Show triggering event
